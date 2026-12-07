@@ -3494,6 +3494,7 @@ CREATE TABLE schema_pilotage.ins_inscription AS
     /*inscription.statut_pieces*/ -- TODO v28
     inscription.code_regime AS "code_regime_inscription",
     RI.libelle_long AS "libelle_regime_inscription",
+    RI.code_sise_ins AS "code_sise_regime_inscription",
     inscription.numero_cvec,
     inscription.temoin_cvec_validee,
     inscription.temoin_principale,
@@ -3501,6 +3502,8 @@ CREATE TABLE schema_pilotage.ins_inscription AS
     inscription.mobilite,
     inscription.temoin_neo_bachelier AS "neo_bachelier",
     inscription.temoin_souhait_amenagement AS "souhait_amenagement",
+    inscription.code_cursus_amenage_sise AS "code_cursus_amenage_sise",
+    inscription.code_amenagement_parcoursup AS "code_amenagement_parcoursup",
     
     NULL AS "admission_voie", -- TODO v28 introuvable
     CON.annee_concours AS "admission_annee_concours",
@@ -3523,6 +3526,8 @@ CREATE TABLE schema_pilotage.ins_inscription AS
     inscription.annee_obtention_dernier_diplome,
     inscription.code_type_du_dernier_diplome AS "code_type_dernier_diplome_obtenu",
     DDO.libelle_long AS "libelle_type_dernier_diplome_obtenu",
+    DDO.code_bcn AS "code_bcn_type_dernier_diplome_obtenu",
+    
     inscription.motif_annulation,
     inscription.temoin_avec_remboursement AS "avec_remboursement",
     inscription.code_ecole_doctorale AS "code_ecole_doctorale",
@@ -3532,9 +3537,11 @@ CREATE TABLE schema_pilotage.ins_inscription AS
     inscription.temoin_convention_etablissement,
     inscription.code_programme_echange AS "code_programme_echange",
     ECH.libelle_long AS "libelle_programme_echange",
+    ECH.code_bcn AS "code_bcn_programme_echange",
     inscription.code_pays_echange AS "code_programme_echange_pays",
     P1.libelle_long AS "libelle_programme_echange_pays",
     inscription.temoin_enseignement_distance_depuis_france,
+    
     inscription.date_creation AS "date_de_creation",
     inscription.date_modification AS "date_de_modification"
 
