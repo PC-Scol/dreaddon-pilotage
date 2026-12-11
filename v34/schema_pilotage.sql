@@ -4175,7 +4175,7 @@ SELECT
 	M.libelle_court AS "modele_libelle_court",
 	M.type_template AS "modele_type_template"
 	
-FROM schema_coc.apprenant_diplome_historique AD
+FROM schema_coc.apprenant_diplome AD
 LEFT JOIN schema_coc.diplome D ON D.id = AD.id_diplome
 LEFT JOIN schema_coc.periode P ON P.id = D.id_periode
 LEFT JOIN schema_coc.apprenant CA ON CA.id = AD.id_apprenant
